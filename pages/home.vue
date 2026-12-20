@@ -8,6 +8,7 @@
       <div class="shape shape-3"></div>
     </div>
 
+    
     <!-- Navigation Bar -->
     <v-app-bar :elevation="0" color="transparent" class="px-4 mt-2" absolute>
         <v-container class="d-flex align-center py-2 fill-height">
